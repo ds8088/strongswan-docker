@@ -1,6 +1,6 @@
 # strongswan-docker
 
-This is a Docker image for running strongSwan (the IKE daemon) from Alpine stable repos.
+This is a Docker image for running strongSwan (the IKE daemon) built from upstream sources on Alpine Linux.
 
 The image entrypoint script supports automatic reloading of configuration and certificate files.
 
